@@ -7,12 +7,12 @@
     "Joey Grable <joey@getcommunity.com> (https://joeygrable.com)"
   ],
   "devDependencies": {
-    "@changesets/cli": "^3.1.0",
+    "@changesets/cli": "^3.2.0",
     "concurrently": "^10.1.0",
     "depcheck": "^1.4.7",
     "prettier-plugin-organize-imports": "^4.3.0",
     "syncpack": "15.3.3",
-    "turbo": "^2.11.14",
+    "turbo": "^2.11.15",
     "typescript": "^5.9.3"
   },
   "keywords": [],
@@ -51,9 +51,5 @@
     "test:all": "turbo test",
     "typecheck": "turbo typecheck",
     "typecheck:all": "turbo typecheck"
-  },
-  "workspaces": [
-    "packages/*",
-    "apps/*"
-  ]
+  }
 }
