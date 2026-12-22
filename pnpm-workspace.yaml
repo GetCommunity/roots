@@ -11,3 +11,15 @@ minimumReleaseAgeExclude:
   - "@solidjs/signals@2.0.1"
   - "@solidjs/web@2.0.1"
   - solid-js@2.0.1
+permissions:
+  '@solidjs/web':
+    skills: true
+  dotenv:
+    skills: [dotenv, dotenvx]
+  solid-js:
+    skills: [reactivity-diagnostics, solid-2.0, solid-2.0-cheatsheet]
+  tsdown:
+    skills: true
+skills:
+  dirs:
+    - .claude/skills

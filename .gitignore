@@ -9,7 +9,8 @@ dist-ssr
 dist
 gitignore
 coverage
-.git
+
+.github/instructions
 
 # debug
 .DS_Store
@@ -31,6 +32,9 @@ lerna-debug.log
 .env.production.local
 !.env.example
 !.env.template.*
+
+# private files
+private
 
 # database dumps
 assets/db/init/*.dump
