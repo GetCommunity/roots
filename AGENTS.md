@@ -26,7 +26,6 @@
 
 ## Root command traps
 
-- **Never run `pnpm test` or `pnpm test:all` at the root, or `pnpm test` in `packages/gcemail`.** The gcemail `test` script sends real emails to the configured test group.
 - The root pnpm/turbo workspace holds only `client-styleguides`, `gcemail`, `strapi-blocks-solid-renderer` and `ts-kit`. Apps and `gc-validators` are excluded, so:
   - `dev:www`, `dev:backend`, `dev:frontend` and `build:validators` fail with "No package found".
   - `build:apps` succeeds but builds nothing.
@@ -61,7 +60,7 @@ Backend tests are end-to-end against a running Strapi and need `.env.test`. Use 
 
 ### Issue tracker
 
-GitHub Issues, in the repo of the submodule the work affects; root and cross-project work goes in `GetCommunity/roots`, which is public. See `.agents/docs/issue-tracker.md`.
+Local markdown under `.scratch/<feature>/` at the root, gitignored, for all projects. See `.agents/docs/issue-tracker.md`.
 
 ### Triage labels
 

@@ -9,7 +9,7 @@ This is a multi-context repo: each submodule is its own context.
 - **`GLOSSARY-MAP.md`** at the root: it points at one `GLOSSARY.md` per context. Read each one relevant to the topic.
 - **`<submodule>/GLOSSARY.md`**: that project's terms.
 - **`<submodule>/docs/adr/`**: decisions about that project. Read the ADRs that touch the area you're about to work in.
-- **`docs/adr/`**: decisions that span projects. The root `docs/` is itself a submodule (`GetCommunity/docs`, public).
+- **`docs/adr/`**: decisions that span projects. The root `docs/` is itself a submodule (`GetCommunity/docs`, public), which also holds these agent docs in `docs/agents/`.
 
 If any of these files don't exist, **proceed silently**. Don't flag their absence; don't suggest creating them upfront. The `/domain-modeling` skill (reached via `/grill-with-docs` and `/improve-codebase-architecture`) creates them lazily when terms or decisions actually get resolved.
 

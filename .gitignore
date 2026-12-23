@@ -74,3 +74,6 @@ gcemail/html/**
 gcemail/mjml/**
 !gcemail/html/.gitkeep
 !gcemail/mjml/.gitkeep
+
+# local issue tracker
+.scratch/
